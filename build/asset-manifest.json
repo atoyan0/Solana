@@ -1,0 +1,31 @@
+{
+  "files": {
+    "main.css": "/static/css/main.3fd7445e.css",
+    "main.js": "/static/js/main.6b6f1414.js",
+    "static/media/bulidback.jpg": "/static/media/bulidback.b0c74357118bba32f1b7.jpg",
+    "static/media/time2.png": "/static/media/time2.66112038ef35acffb1c9.png",
+    "static/media/learn.jpg": "/static/media/learn.fbd600996b3d8f7682d4.jpg",
+    "static/media/upback.png": "/static/media/upback.61004a5bb794825c8adc.png",
+    "static/media/boy.png": "/static/media/boy.64c235ddeff09ced0c16.png",
+    "static/media/community.png": "/static/media/community.556950fd38dfff8d9450.png",
+    "static/media/timeback.png": "/static/media/timeback.68220d9e0b2704ddee3d.png",
+    "static/media/bulid2.png": "/static/media/bulid2.39817d0a8561549c5ac6.png",
+    "static/media/time4.png": "/static/media/time4.b20bba7b98da4ed4d270.png",
+    "static/media/bulid6.png": "/static/media/bulid6.1757cb3a505c873617f2.png",
+    "static/media/bulid4.png": "/static/media/bulid4.907d81fbb3ccdf6d8cab.png",
+    "static/media/bulid5.png": "/static/media/bulid5.f318376ec5e775dfde6b.png",
+    "static/media/bulid1.png": "/static/media/bulid1.3abe44a5a7452cb2bf33.png",
+    "static/media/bulid3.png": "/static/media/bulid3.ab9d1171f643e879e808.png",
+    "static/media/time3.png": "/static/media/time3.7a25caf1c7e0fabcc794.png",
+    "static/media/network.jpg": "/static/media/network.3ec7199dd4bc65d2261f.jpg",
+    "static/media/time1.png": "/static/media/time1.45a6a0076262633901e7.png",
+    "static/media/time5.png": "/static/media/time5.4ef13033e04a584e6bfb.png",
+    "index.html": "/index.html",
+    "main.3fd7445e.css.map": "/static/css/main.3fd7445e.css.map",
+    "main.6b6f1414.js.map": "/static/js/main.6b6f1414.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3fd7445e.css",
+    "static/js/main.6b6f1414.js"
+  ]
+}

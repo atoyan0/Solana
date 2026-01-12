@@ -1,0 +1,69 @@
+.randomCol {
+  width: 100%;
+  min-height: 950px;
+  background: url("../objectPic/community/community.png");
+  background-size: 100% 126% !important;
+  background-repeat: no-repeat;
+  gap: 55px;
+
+  section {
+    gap: 55px;
+    padding: 50px 0px;
+    justify-content: space-between;
+  }
+}
+
+.forText {
+  width: 350px;
+  height: 200px;
+
+  h3 {
+    color: white;
+    font-size: 40px;
+  }
+}
+
+.numberContainer {
+  min-height: 700px;
+  gap: 15px;
+}
+
+.containerForText {
+  height: 200px;
+  justify-content: center;
+
+  h2 {
+    font-size: 120px;
+    color: white;
+    letter-spacing: 2px;
+  }
+
+  p {
+    font-size: 16px;
+    color: #a5a5a5;
+  }
+}
+
+.numberContainer>.containerForText:nth-of-type(1) h2 {
+  background: linear-gradient(90deg,
+      rgba(125, 39, 238, 1) 50%,
+      rgba(47, 195, 172, 1) 100%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.numberContainer>.containerForText:nth-of-type(2) h2 {
+  background: linear-gradient(90deg,
+      rgba(47, 195, 172, 1) 50%,
+      rgba(5, 80, 217, 1) 100%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.numberContainer>.containerForText:nth-of-type(3) h2 {
+  background: linear-gradient(90deg,
+      rgba(0, 124, 148, 1) 50%,
+      rgba(1, 229, 182, 1) 100%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

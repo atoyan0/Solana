@@ -1,0 +1,96 @@
+.footer {
+    min-height: 500px;
+    background-color: #000508;
+
+    section {
+        min-height: 500px;
+        align-items: center;
+        padding-top: 108px;
+    }
+
+    .box {
+        width: 500px;
+        height: 400px;
+        padding-top: 50px;
+        gap: 35px;
+
+        .logo {
+            width: 50px;
+            height: 50px;
+            object-fit: cover;
+        }
+
+        h3 {
+            color: white;
+            font-weight: 300;
+            font-size: 22px;
+        }
+
+        .icons {
+            gap: 5px;
+        }
+
+        .icon {
+            padding: 3px 11px;
+            background-color: #848895;
+
+            img {
+                width: 25px;
+                height: 19px;
+                object-fit: contain;
+            }
+        }
+
+        .icon:nth-last-of-type(3) {
+            border-radius: 15px;
+        }
+
+        p {
+            color: #848895;
+            font-size: 18px;
+        }
+    }
+
+    .box1 {
+        width: 200px;
+        height: 400px;
+        padding-top: 50px;
+
+        li:nth-of-type(1) {
+            color: white;
+            font-size: 26px;
+        }
+
+        ul {
+            gap: 20px;
+        }
+
+        li {
+            color: #7C808C;
+            font-size: 23px;
+        }
+
+        h3 {
+            color: #7C808C;
+            font-size: 30px;
+            text-align: right;
+        }
+    }
+
+    .box2 {
+        width: 230px;
+    }
+}
+
+.pordznakan {
+    display: flex;
+    justify-content: center !important;
+    text-align: center !important;
+    width: 700px;
+}
+
+.pordznakan > .box2 {
+    position: relative;
+    transform: translateX(-100%);
+    left: 40%;
+}

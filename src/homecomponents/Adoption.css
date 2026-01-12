@@ -1,0 +1,126 @@
+.adoptionContainer {
+  min-height: 700px;
+  position: relative;
+}
+
+.adoptionContainer::before {
+  position: absolute;
+  content: '';
+  width: 100%;
+  top: 0%;
+  left: 0%;
+}
+
+.adaptionSection {
+  padding: 20px;
+  justify-content: center;
+  gap: 50px;
+  z-index: 321 !important;
+}
+
+.forT {
+  width: 400px;
+  height: 300px;
+  justify-content: center;
+  padding: 10px;
+
+  h2 {
+    color: white;
+    font-size: 57px;
+  }
+
+  p {
+    color: white;
+    font-size: 14px;
+    position: relative;
+  }
+
+  p::before {
+    position: absolute;
+    content: " ";
+    left: -3%;
+    top: 2%;
+    border-radius: 50%;
+    background-color: rgba(0, 124, 148, 1);
+    width: 3px;
+    height: 2px;
+  }
+}
+
+.boxContainer {
+  width: 800px;
+  min-height: 700px;
+  flex-wrap: wrap;
+  justify-content:flex-end;
+  align-content: space-between;
+  gap: 55px 75px;
+}
+
+.block {
+  width: 300px;
+  height: 350px;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 15px 25px;
+  gap: 15px;
+  color: white;
+  border-radius: 20px;
+
+  h3 {
+    font-size: 28px;
+    position: relative;
+  }
+
+  h3::before {
+    position: absolute;
+    content: " ";
+    left: -8%;
+    top: 2%;
+    border-radius: 50%;
+    background-color: rgba(0, 124, 148, 1);
+    width: 4px;
+    height: 4px;
+  }
+
+  h2 {
+    font-size: 32px;
+    position: relative;
+  }
+
+  h2::before {
+    position: absolute;
+    content: " ";
+    left: -8px;
+    top: 0;
+    height: 100%;
+    width: 3px;
+  }
+
+  p {
+    color: #a5a5a5;
+    letter-spacing: 1px;
+    font-size: 14px;
+    line-height: 25px;
+  }
+}
+
+.boxContainer>.block:nth-of-type(1) h2::before {
+  background-color: #12636f;
+}
+
+.boxContainer>.block:nth-of-type(2) h2::before {
+  background-color: #9e850d;
+}
+
+.boxContainer>.block:nth-of-type(3) h2::before {
+  background-color: #642daa;
+}
+
+.boxContainer>.block:nth-of-type(4) h2::before {
+  background-color: #119d63;
+}
+
+.boxContainer>.block:nth-of-type(1),
+.boxContainer>.block:nth-of-type(3) {
+  padding-top: 35px;
+}

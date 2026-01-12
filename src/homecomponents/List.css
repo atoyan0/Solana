@@ -1,0 +1,177 @@
+.list {
+    min-height: 850px;
+    position: relative;
+}
+
+.list::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 850px;
+    background: url("../objectPic/itstime/timeback.png") ;
+    background-repeat: no-repeat !important;
+    background-size: 140% 180% !important;
+    transform: scaleY(-1);
+}
+
+.list > * {
+    position: relative;
+    z-index: 1;
+}
+
+
+.ObjOne{
+    width: 500px;
+    height: 750px;
+    /* border: 1px solid yellow; */
+    display: flex;
+    background: transparent;
+    align-items: start;
+    justify-content: start;
+    flex-direction: column;
+    gap: 15px;
+    h2{
+      color: white;
+      font-size: 40px;
+      letter-spacing: 2px;
+    }
+    h6 {
+        color: gray;
+        display: flex;
+        align-items: start;
+        font-size: 18px;
+        gap: 5px;
+        div {
+          width: 5%;
+          border: 3px solid aqua;
+        }
+    }
+}
+
+.ObjTwo{
+    width: 800px;
+    background: transparent;
+    height: 850px;
+    /* border: 1px solid yellow; */
+    gap: 20px;
+    .postOne{
+        background: transparent;
+        width: 45%;
+        height: 80%;
+        /* border: 1px solid red; */
+        gap: 2rem;
+      .past {
+          background: #11111137;
+          width: 90%;
+          height: 50%;
+          border-radius: 15px;
+          color: white;
+          display: flex;
+          align-items: start;
+          flex-direction: column;
+          gap: 19px;
+          padding: 20px;
+          h2 {
+            width: 100%;
+            height: 30px;
+            display: flex;
+            justify-content: start;
+            align-items: center;
+            border-left: 2px solid aqua;
+            padding: 10px;
+          }
+          h4 {
+            width: 100%;
+            height: 30px;
+            display: flex;
+            justify-content: start;
+            align-items: center;
+            border-left: 3px solid rgb(255, 0, 238);
+            padding: 10px;
+            font-size: 23px;
+          }
+          div {
+            border: 3px solid aqua;
+          }
+          h3 {
+            width: 50%;
+            font-size: 23px;
+            display: flex;
+            align-items: start;
+            gap: 5px;
+          }
+          p {
+            color : gray;
+            letter-spacing: 4px;
+          }
+      }
+    } 
+    .postTwo{
+        width: 45%;
+        height: 100%;
+        gap: 2rem;
+        /* border: 1px solid rgb(0, 255, 34); */
+        background: transparent;
+        justify-content: start;
+      .past {
+          background: #11111137;
+          width: 90%;
+          border-radius: 15px;
+          height: 37%;
+          color: white;
+          flex-direction: column;
+          align-items: start;
+          gap: 18px;
+          padding: 20px;
+          h2 {
+            width: 100%;
+            height: 30px;
+            display: flex;
+            justify-content: start;
+            align-items: center;
+            border-left: 2px solid aqua;
+            padding: 10px;
+          }
+          h1 {
+            width: 100%;
+            height: 30px;
+            display: flex;
+            justify-content: start;
+            align-items: center;
+            border-left: 3px solid rgb(32, 202, 32);
+            padding: 10px;
+          }
+          h5 {
+            width: 100%;
+            height: 30px;
+            display: flex;
+            justify-content: start;
+            align-items: center;
+            border-left: 2px solid gold;
+            padding: 10px;
+            font-size: 23px;
+          }
+          div {
+            border: 3px solid aqua;
+          }
+          h3 {
+            width: 50%;
+            font-size: 23px;
+            display: flex;
+            align-items: start;
+            gap: 5px;
+          }
+          a {
+            color: rgb(32, 202, 32);
+            text-decoration: underline;
+          }
+          p {
+            color : gray;
+            letter-spacing: 4px;
+          }
+      }
+    } 
+}
+

@@ -1,0 +1,70 @@
+.learn {
+    background: black;
+    min-height: 100vh;
+
+}
+
+.learnInfo {
+    gap: 150px;
+    color: silver;
+    .up,
+    .down{
+        gap: 45px;
+    }
+    .down{
+      p{
+        font-size: 18px;
+        color: white;
+      }
+      h3{
+        font-size: 35px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      }
+    }
+
+    .up{
+        h2{
+         font-size:75px ;
+         width: 365px;
+         line-height: 85px;
+        }
+        p{
+            font-size: 18px;
+            width: 325px;
+            line-height: 30px;
+        }
+        .buttons{
+            gap: 25px;
+            button{
+                background: transparent;
+                color: white;
+                cursor: pointer;
+                font-size: 15px;
+                font-weight: 550;
+                border: 1px solid white;
+                padding: 15px 55px;
+                border-radius:25px ;
+            }
+            button:nth-of-type(1){
+                color: black;
+                border: none;
+                background: #14F194;
+                svg{
+                    font-size: 19px;
+                }
+            }
+        }
+    }
+}
+
+.learn > section > div:nth-last-of-type(1) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    div>img {
+        filter:
+            drop-shadow(0 0 15px black) 
+            drop-shadow(0 0 100px purple) 
+            drop-shadow(0 0 15px black);
+    }
+}

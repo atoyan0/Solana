@@ -1,0 +1,58 @@
+.network{
+    min-height: 100vh;
+    background-color: black;
+}
+.networkSection{
+    gap: 15px;
+    height: 1200px;
+    align-items: start;
+    justify-content: center;
+    h2{
+        font-size: 60px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        color: white;
+    }
+    p{
+        font-size: 20px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        color: #97978E;
+    }
+}
+.networkBoxContent{
+    width: 100%;
+    height: 900px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(3,1fr);
+    justify-content: space-between;
+    align-content: space-between;
+    gap: 15px;
+}
+.networkBox{
+    border-radius:20px ;
+    background-color: #19171C;
+    color: white;
+    padding: 30px 50px;
+    justify-content: space-between;
+    h3{
+        color: #7D4E6A;
+        font-size: 18px;
+        font-weight: 550;
+        letter-spacing: 2px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        svg{
+            font-size: 20px;margin-left: 12px;
+        }
+    }
+    h2{
+        font-size: 25px;
+    }
+    p{
+        font-size: 23px;
+        color: white;
+        line-height: 35px;
+    }
+    h3:nth-of-type(2){
+        color: white;
+    }
+}

@@ -1,0 +1,55 @@
+.buildPages{
+    min-height: 100vh;
+    background: black;
+}
+.gridBox{
+    width: 1400px;
+    height: 800px;
+    display: grid;
+    grid-template-columns:repeat(3,1fr) ;
+    grid-template-rows: repeat(3,1fr);
+    justify-content: space-between;
+    align-content: space-between;
+    gap: 25px;
+
+}
+.buildItems{
+    color: white;
+    padding-left: 30px;
+    border-radius: 20px;
+    position: relative;
+    justify-content: end;
+    padding: 50px 30px;
+    gap: 13px;
+    button{
+        padding: 3px 18px;
+        border-radius:20px;
+        color: white;
+        font-size: 16px;
+        background-color:#C650FA;
+    }
+    h3{
+        font-size: 23px;
+    }
+    svg{
+        font-size: 18px;
+        position: absolute;
+        right: 30px;
+        bottom: 30px;
+    }
+}
+.buildItems:nth-of-type(1){
+    grid-column: 1/4;
+    h3{
+        font-size: 47px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+    p{
+        font-size: 18px;
+        line-height: 29px;
+        width: 400px;
+    }
+    svg{
+        position: static;
+    }
+}

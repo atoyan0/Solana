@@ -1,0 +1,31 @@
+.lastTextPage {
+    min-height: 500px;
+
+}
+.lastTextSection {
+        width: 1250px;
+        height: 500px;
+        background: url('../objectPic/itstime/timeback.png');
+        background-size: 100% 217% !important;
+        background-position: center;
+        gap: 50px;
+        
+    h2 {
+        font-size: 45px;
+        width: 850px;
+        color: white;
+        text-align: center;
+    }
+
+    button {
+        color: white;
+        cursor: pointer;
+        padding: 18px 45px;
+        font-size: 16px;
+        background: transparent;
+        border-radius: 35px;
+        border: 1px solid black;
+        background: linear-gradient(to right,
+                purple, black);
+    }
+    }

@@ -1,0 +1,91 @@
+.upPicture {
+    min-height: 950px;
+    background: black;
+    position: relative;
+}
+
+.upPicture::before,
+.upPicture::after {
+    content: '';
+    position: absolute;
+    background: url("../objectPic/up/upback.png");
+    background-repeat: no-repeat !important;
+    background-size: 140% 190%;
+    width: 50%;
+    height: 100%;
+}
+
+.upPicture::before {
+    left: 0%;
+    background-position: 175% 45%;
+}
+
+.upPicture::after {
+    right: 0%;
+    background-position: -90% 45%;
+}
+
+.upPicture {
+    section {
+        color: white;
+        z-index: 321;
+        gap: 50px;
+        text-align: center;
+
+        h2 {
+            font-size: 60px;
+            width: 700px;
+            line-height: 70px;
+        }
+
+        p {
+            width: 500px;
+            font-size: 18px;
+            line-height: 28px;
+        }
+
+        .buttons {
+            gap: 25px;
+
+            button {
+                color: white;
+                cursor: pointer;
+                padding: 13px 40px;
+                font-size: 16px;
+                background: transparent;
+                border: 1px solid white;
+                border-radius: 35px;
+            }
+
+            button:nth-of-type(1) {
+                border: none;
+                background: linear-gradient(
+                    to right,
+                    purple, transparent);
+            }
+        }
+        span{
+           margin-top: 100px;
+           color: dodgerblue;
+           font-size: 18px;
+           word-spacing: 9px;
+        }
+    }
+}
+
+.forIcon{
+    section {
+        width: 1500px;
+    }
+    section > div{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      height: 100%;
+    }
+    .tikinb > div:nth-last-of-type(1) {
+        padding-right: 25px;
+    }
+}
+
